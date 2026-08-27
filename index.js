@@ -1,9 +1,10 @@
-function saludar(nombre) {
+function saludar({ nombre, idioma = "es" } = {}) {
   if (!nombre) return "Hola, desconocido!";
-  return `Hola, ${nombre}!`;
+  return idioma === "en" ? `Hello, ${nombre}!` : `Hola, ${nombre}!`;
 }
+
 function despedir(nombre) {
-    return `Chao, ${nombre || "desconocido"}!`;
+  return `Chao, ${nombre || "desconocido"}!`;
 }
 
 console.log(saludar("estudiante"));
